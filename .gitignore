@@ -1,0 +1,5 @@
+.venv
+__pycache__
+food41*
+microsoft*
+test.ipynb
